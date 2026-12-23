@@ -15,7 +15,7 @@ Computer Science student at AASTMT in Alexandria, Egypt, graduating in 2027. I b
 | [Unity projects](https://github.com/Ayakann/unity-projects) | Scripts from an AR car showroom and a ball game | Unity, C#, Vuforia |
 | [Story games](https://github.com/Ayakann/unity-story-games) | A city decision game and an escape room | Unity, C#, Fungus |
 | [AETHERIA](https://github.com/Ayakann/aetheria-blender) | 3D fantasy island with day, sunset and night lighting | Blender, Python |
-| [Multimedia portfolio](https://github.com/Ayakann/multimedia-portfolio) | Two short cartoons, from story to final edit | Premiere Pro, Blender, AI tools |
+| [Multimedia portfolio](https://github.com/Ayakann/multimedia-portfolio) | Two short cartoons: [Karko and Nona](https://www.youtube.com/shorts/Sq7FRKXiv9I) and [The Impossible Kitchen](https://www.youtube.com/watch?v=x6Q90hTLVJ8) | Premiere Pro, Blender, AI tools |
 
 I'm also working on an AI personal assistant.
 
