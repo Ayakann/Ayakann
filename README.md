@@ -13,7 +13,9 @@ Computer Science student at AASTMT in Alexandria, Egypt, graduating in 2027. I b
 | [Yakan Club](https://github.com/Ayakann/yakan-club-android) | Android app for managing club members, with sign-up, login and password reset | Kotlin, Firebase |
 | [Yakan's Restaurant](https://github.com/Ayakann/yakans-restaurant) | Responsive restaurant website and a four-page menu design | HTML, CSS, PHP, InDesign |
 | [Unity projects](https://github.com/Ayakann/unity-projects) | Scripts from an AR car showroom and a ball game | Unity, C#, Vuforia |
+| [Story games](https://github.com/Ayakann/unity-story-games) | A city decision game and an escape room | Unity, C#, Fungus |
 | [AETHERIA](https://github.com/Ayakann/aetheria-blender) | 3D fantasy island with day, sunset and night lighting | Blender, Python |
+| [Multimedia portfolio](https://github.com/Ayakann/multimedia-portfolio) | Two short cartoons, from story to final edit | Premiere Pro, Blender, AI tools |
 
 I'm also working on an AI personal assistant.
 
